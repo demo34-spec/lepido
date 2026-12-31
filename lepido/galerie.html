@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ee">
+  <meta name="description" content="Albums de photos des fleurs, papillons et papillons de nuit du guide Ailes et Nature.">
+  <title>Galerie — Ailes &amp; Nature</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://thumb.wikimedia.org">
+  <link rel="stylesheet" href="lepido.css">
+  <script src="galerie.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller à la galerie</a>
+  <header class="site-header gallery-header">
+    <a class="brand" href="lepido.html" aria-label="Accueil Ailes et Nature">
+      <span class="brand-icon" aria-hidden="true">✳</span>
+      <span>ailes <i>&amp;</i> nature<span class="brand-dot">.</span></span>
+    </a>
+    <a class="nav-cta" id="gallery-return" href="lepido.html#meet">← Retour aux voisins ailés</a>
+  </header>
+
+  <main class="gallery-main" id="main">
+    <section class="gallery-intro" aria-labelledby="gallery-title">
+      <p class="eyebrow">Album photo · Wikimedia Commons</p>
+      <h1 id="gallery-title">Galerie photo</h1>
+      <p class="gallery-latin" id="gallery-latin"></p>
+      <p class="gallery-description" id="gallery-description">Une collection de photos de l’espèce ou de la fleur sélectionnée.</p>
+    </section>
+
+    <section class="gallery-content" id="gallery-content" aria-label="Galerie de photos">
+      <div class="gallery-facts" id="gallery-facts" hidden></div>
+      <p class="gallery-status" id="gallery-status" role="status" aria-live="polite">Chargement des photos…</p>
+      <div class="gallery-grid" id="gallery-grid"></div>
+      <div class="gallery-error" id="gallery-error" hidden>
+        <p id="gallery-error-message"></p>
+        <button class="button button-dark" id="gallery-retry" type="button">Réessayer</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer gallery-footer">
+    <a class="brand" href="lepido.html"><span class="brand-icon" aria-hidden="true">✳</span><span>ailes <i>&amp;</i> nature<span class="brand-dot">.</span></span></a>
+    <p>Les photos proviennent de Wikimedia Commons.</p>
+    <a class="underlined-link" id="gallery-footer-return" href="lepido.html#meet">Découvrir les autres voisins <span aria-hidden="true">→</span></a>
+  </footer>
+</body>
+</html>
